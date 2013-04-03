@@ -6,7 +6,7 @@ Les principales fonctionnalités d'ores et déjà développées permettent :
 * la gestion des termes : statut, langue, identifiant unique de type URI, notes typées associées aux termes, affectation des termes à des concepts, équivalences entre termes ... ;
 * la gestion des concepts : statut, identifiant unique de type URI, notes typées associées aux concepts, relations hiérarchiques et associatives entre concepts …
 * la gestion des tableaux de concepts (relais virtuels, facettes) et leur exploitation dans les éditions ;
-* la gestion des groupe des concepts (microthésaurus, thématique, domaine …) ; 
+* la gestion des groupes de concepts (microthésaurus, thématique, domaine …) ; 
 * les éditions alphabétiques et hiérarchiques ;
 * les imports et les exports de thésaurus au format SKOS/RDF ; 
 * la consultation par des web services.
