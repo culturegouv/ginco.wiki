@@ -1,4 +1,4 @@
-GINCO est une application développée par le ministère de la culture et de la communication et dédiée à la gestion de référentiels terminologiques. Elle met en oeuvre les principes définis dans la norme ISO 25964-1:2011 Information et documentation -- Thésaurus et interopérabilité avec d'autres vocabulaires -- Partie 1: Thésaurus pour la recherche documentaire.
+GINCO est une application multiutilisateurs dédiée à la gestion de référentiels terminologiques. Elle met en oeuvre les principes définis dans la norme ISO 25964-1:2011 Information et documentation -- Thésaurus et interopérabilité avec d'autres vocabulaires -- Partie 1: Thésaurus pour la recherche documentaire.
 
 # Fonctionnalités
 Les principales fonctionnalités d'ores et déjà développées permettent :
@@ -13,7 +13,7 @@ Les principales fonctionnalités d'ores et déjà développées permettent :
 
 # Méthode de développement
 
-La première version de l'application est en cours de développement selon la méthodologie agile SCRUM. Le « backlog » présente la liste priorisée des fonctionnalités développées ou prévues. Il est mis à la disposition de la communauté, qui peut nous faire part de ses suggestions et propositions.
+La première version de l'application a été développée selon la méthodologie agile SCRUM. Le « backlog » présente la liste priorisée des fonctionnalités développées ou prévues. Il est mis à la disposition de la communauté, qui peut nous faire part de ses suggestions et propositions.
 
 # Perspectives
 
