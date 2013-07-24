@@ -1,6 +1,7 @@
 BIENVENUE SUR LE WIKI GINCO !
 
-GINCO est une application développée par le ministère de la culture et de la communication et dédiée à la gestion de référentiels terminologiques. Elle met en oeuvre les principes définis dans la norme ISO 25964-1:2011 Information et documentation -- Thésaurus et interopérabilité avec d'autres vocabulaires -- Partie 1: Thésaurus pour la recherche documentaire.
+GINCO est une application multiutilisateurs en mode web dédiée à la gestion de référentiels terminologiques. Elle met en oeuvre les principes définis dans la norme ISO 25964-1:2011 Information et documentation -- Thésaurus et interopérabilité avec d'autres vocabulaires -- Partie 1: Thésaurus pour la recherche documentaire.
+Les premiers développements ont été réalisés par le ministère de la culture et de la communication. Ils sont mis à la disposition de la communauté. Pour faciliter la découverte de l'application, une machine virtuelle de test a été réalisée.
 
 [[Development]]
 
